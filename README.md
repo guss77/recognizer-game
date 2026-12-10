@@ -6,7 +6,7 @@ to challenge your friends to a game of "Recognizer".
 
 If you are reading this document, then its likely because you want to run your
 own instance, if so - look for the "Installation" section. Otherwise, you might
-want to try playing on the hosted setup at [http://recognizer.geek.co.il](http://recognizer.geek.co.il).
+want to try playing on the hosted setup at [https://recognizer.geek.co.il](https://recognizer.geek.co.il).
 
 ## Instructions of use
 
