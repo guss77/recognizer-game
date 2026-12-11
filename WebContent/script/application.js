@@ -34,6 +34,7 @@ function initPubNub(errHandler) {
 	return PUBNUB.init({
 		publish_key: 'pub-c-a92702b5-1b49-4964-81c4-39d58adf19e3',
 		subscribe_key: 'sub-c-3e8bc75c-dc8f-11e5-9c7b-02ee2ddab7fe',
+		ssl: true,
 		error: errHandler
 	});
 }
